@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hotels - Nestoria</title>
+  <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/25/25694.png" type="image/png">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+    /* Header */
+    header {
+      background: #222;
+      color: white;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 22px;
+    }
+    .login-btn {
+      background: #ff9800;
+      color: white;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .login-btn:hover {
+      background: #e68900;
+    }
+    /* Search Bar (smaller than homepage) */
+    .search-bar {
+      background: #f9f9f9;
+      padding: 10px;
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      border-bottom: 1px solid #ddd;
+    }
+    .search-bar input, 
+    .search-bar select {
+      padding: 8px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 13px;
+      min-width: 120px;
+    }
+    .search-btn {
+      background: #4caf50;
+      color: white;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 13px;
+    }
+    .search-btn:hover {
+      background: #3e8e41;
+    }
+    /* Layout */
+    .container {
+      flex: 1;
+      display: flex;
+    }
+    /* Filters Section */
+    .filters {
+      width: 250px;
+      background: #f5f5f5;
+      padding: 20px;
+      border-right: 1px solid #ddd;
+    }
+    .filters h3 {
+      margin-top: 0;
+      font-size: 18px;
+    }
+    .filter-group {
+      margin-bottom: 20px;
+    }
+    .filter-group label {
+      display: block;
+      margin: 5px 0;
+    }
+    /* Hotel Listings Section */
+    .listings {
+      flex: 1;
+      padding: 20px;
+      text-align: center;
+      color: #777;
+      font-size: 16px;
+    }
+    /* Footer */
+    footer {
+      background: #f4f4f4;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-top: 1px solid #ddd;
+    }
+    footer a {
+      margin-right: 15px;
+      text-decoration: none;
+      color: #333;
+    }
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>Nestoria</h1>
+    <a href="login.html"><button class="login-btn">Login</button></a>
+  </header>
+
+  <!-- Search Bar -->
+  <div class="search-bar">
+    <input type="text" placeholder="Where">
+    <input type="date" placeholder="Check-in">
+    <input type="date" placeholder="Check-out">
+    <select>
+      <option value="" disabled selected>Rooms</option>
+      <option>1</option>
+      <option>2</option>
+      <option>3+</option>
+    </select>
+    <select>
+      <option value="" disabled selected>Guests</option>
+      <option>1</option>
+      <option>2</option>
+      <option>3+</option>
+    </select>
+    <button class="search-btn">Search</button>
+  </div>
+
+  <!-- Main Container -->
+  <div class="container">
+    <!-- Filters Section -->
+    <aside class="filters">
+      <h3>Filters</h3>
+      
+      <div class="filter-group">
+        <strong>Price</strong>
+        <label><input type="checkbox"> Under $100</label>
+        <label><input type="checkbox"> $100 - $300</label>
+        <label><input type="checkbox"> Above $300</label>
+      </div>
+      
+      <div class="filter-group">
+        <strong>Room Rating</strong>
+        <label><input type="checkbox"> ★★★★★</label>
+        <label><input type="checkbox"> ★★★★☆</label>
+        <label><input type="checkbox"> ★★★☆☆</label>
+      </div>
+      
+      <div class="filter-group">
+        <strong>Room Type</strong>
+        <label><input type="checkbox"> Single</label>
+        <label><input type="checkbox"> Double</label>
+        <label><input type="checkbox"> Suite</label>
+      </div>
+    </aside>
+
+    <!-- Listings Section -->
+    <section class="listings">
+      <p>Hotel listings will appear here...</p>
+    </section>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div>
+      <a href="#">About Us</a>
+      <a href="#">Contact Us</a>
+      <a href="#">Terms & Services</a>
+    </div>
+    <p>© 2025 Nestoria</p>
+  </footer>
+</body>
+</html>

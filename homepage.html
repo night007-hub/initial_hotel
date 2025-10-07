@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nestoria</title>
+  <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/25/25694.png" type="image/png">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+    header {
+      background: #222;
+      color: white;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 24px;
+    }
+    .login-btn {
+      background: #ff9800;
+      color: white;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .login-btn:hover {
+      background: #e68900;
+    }
+    main {
+      flex: 1;
+      padding: 30px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+    .search-container {
+      background: #f9f9f9;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      justify-content: center;
+      margin-bottom: 20px;
+    }
+    .search-container input, 
+    .search-container select {
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 14px;
+      min-width: 160px;
+    }
+    .search-btn {
+      background: #4caf50;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+    .search-btn:hover {
+      background: #3e8e41;
+    }
+    .business-btn {
+      margin-top: 10px;
+      padding: 10px 20px;
+      border: none;
+      background: #2196f3;
+      color: white;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+    .business-btn:hover {
+      background: #1976d2;
+    }
+    footer {
+      background: #f4f4f4;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-top: 1px solid #ddd;
+    }
+    footer a {
+      margin-right: 15px;
+      text-decoration: none;
+      color: #333;
+    }
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>Nestoria</h1>
+    <a href="login.html"><button class="login-btn">Login</button></a>
+  </header>
+
+  <!-- Content -->
+  <main>
+    <h2>Welcome to Nestoria</h2>
+    <p>
+      Nestoria is your trusted partner for all your real estate and housing needs.  
+      Our platform connects buyers, sellers, and businesses in the most seamless way possible.
+    </p>
+
+    <!-- Search Bar -->
+    <div class="search-container">
+      <input type="text" placeholder="Where">
+      <input type="date" placeholder="Check-in">
+      <input type="date" placeholder="Check-out">
+      <select>
+        <option value="" disabled selected>Rooms</option>
+        <option>1</option>
+        <option>2</option>
+        <option>3+</option>
+      </select>
+      <select>
+        <option value="" disabled selected>Guests</option>
+        <option>1</option>
+        <option>2</option>
+        <option>3+</option>
+      </select>
+      <button class="search-btn">Search</button>
+    </div>
+
+    <!-- For Business Button -->
+    <a href="login.html"><button class="business-btn">For Business</button></a>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div>
+      <a href="#">About Us</a>
+      <a href="#">Contact Us</a>
+      <a href="#">Terms & Services</a>
+    </div>
+    <p>© 2025 Nestoria</p>
+  </footer>
+</body>
+</html>
